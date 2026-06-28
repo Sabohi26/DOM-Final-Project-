@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #1b1f27;
+  color: #e8e6e1;
+  font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 16px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  font-size: clamp(22px, 5vw, 28px);
+  margin: 0 0 8px;
+}
+
+header p {
+  color: #9aa3b2;
+  font-size: 13.5px;
+  margin: 0;
+}
+
+.check {
+  color: #6bcb77;
+}
+
+.demo-area {
+  background: #232938;
+  border: 1px solid #2c3349;
+  border-radius: 10px;
+  padding: 20px 24px;
+  width: 100%;
+  max-width: 420px;
+  margin-bottom: 20px;
+}
+
+.demo-area p.info {
+  font-size: 14px;
+  color: #cfd4dc;
+  margin: 0 0 8px;
+}
+
+#fruit-list {
+  margin: 12px 0 0;
+  padding-left: 20px;
+}
+
+#fruit-list li {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+#runDemo {
+  background: #ffb86c;
+  color: #1b1f27;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: transform .1s, background .15s;
+}
+
+#runDemo:hover {
+  background: #ffc98a;
+}
+
+#runDemo:active {
+  transform: scale(0.97);
+}
+
+#runDemo:focus-visible {
+  outline: 2px solid #ffb86c;
+  outline-offset: 3px;
+}
+
+#output {
+  width: 100%;
+  max-width: 420px;
+  background: #11151f;
+  border: 1px solid #2c3349;
+  border-radius: 10px;
+  padding: 16px 18px;
+  min-height: 40px;
+}
+
+#output p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 8px;
+  color: #cfd4dc;
+}
+
+#output p:last-child {
+  margin-bottom: 0;
+}
+
+#output strong {
+  color: #ffb86c;
+}
